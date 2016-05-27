@@ -1,1 +1,3 @@
 Aplicación móvil con una interfaz sencilla para que su uso no sea complicado para el usuario, en donde esta aplicación permita ofrecer información real de veterinarias disponibles,la ubicación y que acciones realizar cuando tu mascota esta enferma. En caso de que tu mascota se encuentre enferma te dará a conocer la hora o horarios en donde tengas que darle los medicamentos necesarios a modo de recordatorio.   
+
+Integrantes: Jose Luis Vargas Ochoa
